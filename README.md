@@ -1,6 +1,6 @@
 # Measures on Cameron’s treelike classes and applications to tensor categories
 
-**Thanh Can and Thomas Rüd · MIT PRIMES-USA, 2025**
+**Thanh (Julian) Can and Thomas Rüd · MIT PRIMES-USA, 2025**
 
 [Paper (PDF)](PRIMES2025_FinalPaper.pdf) · [arXiv:2603.03690](https://arxiv.org/abs/2603.03690)
 
